@@ -62,7 +62,7 @@ export default {
 };
 </script>
 <template>
-  <div class="space-y-24 pb-20">
+  <div id="top" class="space-y-24 pb-20">
     <section class="relative overflow-hidden pt-20 pb-16 md:pt-32 md:pb-24">
       <div
         class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-color-1/10 via-n-8 to-n-8 pointer-events-none"
@@ -169,7 +169,7 @@ export default {
                 class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border border-stroke-1 bg-n-8 group-hover:border-color-1 animate-fade-in-down transition-transform duration-300 ease-in-out hover:scale-105"
               >
                 <img
-                  src="../components/assets/port.jpg"
+                  src="../components/assets/port_2.png"
                   alt="Profile photo"
                   class="w-full h-full object-cover contrast-125 group-hover:grayscale-0 transition-all duration-500"
                 />
@@ -563,5 +563,45 @@ export default {
         </form>
       </div>
     </section>
+  </div>
+
+  <div class="footer-social-icon w-full flex justify-center items-center py-8">
+    <ul class="flex justify-center items-center gap-6 w-full m-0 p-0 list-none">
+      <li>
+        <a
+          href="https://www.github.com/vramirez2022"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          class="flex items-center justify-center w-12 h-12 rounded-full border border-purple-500/40 text-purple-400 hover:text-white hover:bg-purple-600 hover:border-purple-400 hover:shadow-[0_0_20px_rgba(168,85,247,0.6)] transition-all duration-300"
+        >
+          <i class="fab fa-github text-2xl"></i>
+        </a>
+      </li>
+
+      <li>
+        <a
+          href="https://www.linkedin.com/in/veronica-ramirez-8a4383101/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          class="flex items-center justify-center w-12 h-12 rounded-full border border-purple-500/40 text-purple-400 hover:text-white hover:bg-purple-600 hover:border-purple-400 hover:shadow-[0_0_20px_rgba(168,85,247,0.6)] transition-all duration-300"
+        >
+          <i class="fab fa-linkedin-in text-2xl"></i>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Back to Top -->
+  <div class="w-full flex justify-end items-center px-6 py-4">
+    <a
+      href="#top"
+      aria-label="Back to top"
+      title="Back to top"
+      class="flex items-center justify-center w-16 h-16 rounded-full border-2 border-purple-500/50 bg-n-8 text-purple-400 hover:bg-purple-600 hover:text-white hover:shadow-[0_0_25px_rgba(168,85,247,0.7)] transition-all duration-300"
+    >
+      <i class="fas fa-arrow-up text-5xl"></i>
+    </a>
   </div>
 </template>

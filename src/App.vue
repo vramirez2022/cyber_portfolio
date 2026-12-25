@@ -8,7 +8,7 @@
         class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between"
       >
         <router-link to="/" class="flex items-center space-x-2">
-          <img src="/logo.jfif" alt="Logo" class="w-12 h-12 object-contain" />
+          <img src="/logo.jfif" alt="Logo" class="w-20 h-20 object-contain" />
         </router-link>
 
         <div
@@ -51,7 +51,10 @@
     <footer
       class="border-t border-stroke-1 py-8 bg-n-7/50 text-center text-sm text-n-4"
     >
-      <p>&copy; {{ new Date().getFullYear() }} • Veronica Ramirez</p>
+      <p>
+        &copy; {{ new Date().getFullYear() }} • Veronica Ramirez | All Rights
+        Reserved
+      </p>
     </footer>
   </div>
 </template>
