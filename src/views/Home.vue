@@ -169,7 +169,7 @@ export default {
                 class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border border-stroke-1 bg-n-8 group-hover:border-color-1 animate-fade-in-down transition-transform duration-300 ease-in-out hover:scale-105"
               >
                 <img
-                  src="../components/assets/port_2.png"
+                  src="../components/assets/port.jpg"
                   alt="Profile photo"
                   class="w-full h-full object-cover contrast-125 group-hover:grayscale-0 transition-all duration-500"
                 />
