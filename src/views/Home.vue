@@ -597,7 +597,7 @@ export default {
 
       <li>
         <a
-          href="www.linkedin.com/in/veronica-ramirez-csa"
+          href="https://www.linkedin.com/in/veronica-ramirez-csa"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"
