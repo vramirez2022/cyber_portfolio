@@ -461,40 +461,56 @@ export default {
               <span
                 class="text-xs font-mono px-3 py-1 bg-color-5/10 text-color-5 rounded-full"
               >
-                SIEM / Threat Detection
+                IT Helpdesk / Asset Management
               </span>
-              <span class="text-xs text-n-4 font-mono"
-                >Docker / Wazuh / Linux
+              <span class="text-xs text-n-4 font-mono">
+                GLPI / Windows Server / Fedora
               </span>
             </div>
+
             <h3 class="text-xl font-bold text-n-1">
-              Enterprise SIEM & HIDS Platform
+              GLPI Helpdesk & IT Asset Management Lab
             </h3>
+
             <p class="text-n-3 text-sm">
-              Deployed a containerized Wazuh SIEM stack on Linux using Docker.
-              Configured internal API bridging, custom security rules, and
-              real-time endpoint telemetry monitoring for active threat
-              detection
+              Built an enterprise-style IT support environment using GLPI 12.0.3
+              on Windows Server 2022. Configured Active Directory domain
+              services, user access management, technician profiles, and
+              helpdesk ticket workflows. Resolved five simulated support
+              incidents and integrated a Fedora 44 endpoint using GLPI Agent
+              1.22 and OAuth 2.0 for automated hardware and software inventory.
             </p>
+
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs text-n-4 font-mono"
+                >Windows Server 2022</span
+              >
+              <span class="text-xs text-n-4 font-mono">Active Directory</span>
+              <span class="text-xs text-n-4 font-mono">GLPI 12.0.3</span>
+              <span class="text-xs text-n-4 font-mono">Fedora 44</span>
+              <span class="text-xs text-n-4 font-mono">OAuth 2.0</span>
+              <span class="text-xs text-n-4 font-mono">Hyper-V</span>
+            </div>
           </div>
+
           <div
             class="px-6 py-4 bg-n-8/50 border-t border-stroke-1 flex justify-between items-center"
           >
-            <span class="text-xs text-n-4 font-mono"
-              >Status: Deployed & Active</span
-            >
+            <span class="text-xs text-n-4 font-mono"> Status: Completed </span>
+
             <a
-              href="https://wazuh.veronica-ramirez.com:8080"
+              href="https://vramirez2022.github.io/GLPI_Helpdesklab/"
               target="_blank"
               rel="noopener noreferrer"
               class="text-sm text-color-5 font-semibold hover:underline"
             >
-              Explore Architecture &rarr;
+              Explore Project &rarr;
             </a>
           </div>
         </div>
       </div>
     </section>
+
     <!-- Contact Section -->
     <section id="contact" class="max-w-3xl mx-auto px-6">
       <div
